@@ -1,4 +1,4 @@
-# install.ps1 - VoxCPM2 Voice Cloner 自動安裝腳本
+﻿# install.ps1 - VoxCPM2 Voice Cloner 自動安裝腳本
 # 自動偵測 GPU 類型，安裝對應的 PyTorch + voxcpm
 #
 # 用法：.\install.ps1

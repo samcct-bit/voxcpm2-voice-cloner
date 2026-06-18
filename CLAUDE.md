@@ -12,11 +12,11 @@
 
 ## Agent 應知道的事
 
-1. **查聲音**：`ls G:\我的雲端硬碟\2026Agents\voxcpm2-voice-cloner\voices\`
-2. **生成**：`& "C:\Users\mathr\voxcpm\Scripts\python.exe" "G:\我的雲端硬碟\2026Agents\voxcpm2-voice-cloner\clone.py" "要說的文字" --voice <名稱>`
+1. **查聲音**：`ls voices/`
+2. **生成**：`.\.venv\Scripts\python.exe clone.py "要說的文字" --voice <名稱>`
 3. **輸出**：`output/cloned_voice.wav`（在專案目錄下）
 4. **模型**：`openbmb/VoxCPM2`（Apache-2.0，可商用）
-5. **裝置**：Intel Arc 140T（XPU），RTF ~3-4x
+5. **裝置**：Intel UHD Graphics 630 (CPU), RTF ~8x
 6. **錄新聲音**：引導使用者打開 `http://127.0.0.1:7860`
 
 ## 使用者自然語言對照
